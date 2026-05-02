@@ -1,0 +1,8 @@
+# Recordings.
+Recordings
+*.wav
+*.mp3
+
+# Miscellanious.
+**/.stfolder
+
