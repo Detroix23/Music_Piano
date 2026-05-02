@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "9406c28af0442f99",
+        "id": "b1a50c6e952435c3",
         "type": "tabs",
         "children": [
           {
-            "id": "b558cba13408295c",
+            "id": "748799ad6374245f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Piano_ToLearn.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Piano_ToLearn"
+              "title": "New tab"
             }
           }
         ]
@@ -94,7 +90,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Piano_ToLearn.md",
+                "file": "Blues_Basics.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +100,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Piano_ToLearn"
+              "title": "Backlinks for Blues_Basics"
             }
           },
           {
@@ -113,12 +109,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Piano_ToLearn.md",
+                "file": "Blues_Basics.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Piano_ToLearn"
+              "title": "Outgoing links from Blues_Basics"
             }
           },
           {
@@ -156,13 +152,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Piano_ToLearn.md",
+                "file": "Blues_Basics.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Piano_ToLearn"
+              "title": "Outline of Blues_Basics"
             }
           }
         ]
@@ -183,11 +179,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "b558cba13408295c",
+  "active": "f9ba9a9562f05e60",
   "lastOpenFiles": [
+    "Blues_Basics.md",
+    "Blues_Basics_v1.pdf",
+    "Piano_ToLearn.md",
     "Sheets/TuttiFrutti_LittleRichard.md",
-    "Sheets/LYR_TuttiFrutti.md",
-    "Untitled.md",
-    "Piano_ToLearn.md"
+    "Sheets/LYR_TuttiFrutti.md"
   ]
 }
